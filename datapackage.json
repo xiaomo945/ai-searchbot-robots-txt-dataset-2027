@@ -1,0 +1,24 @@
+{
+  "profile": "tabular-data-package",
+  "name": "ai-searchbot-robots-txt-dataset-2027",
+  "title": "2027 Q1 B2B AI & SaaS robots.txt AI SearchBot Blocking Dataset (n = 300)",
+  "description": "Live RFC 9309 HTTP audit of 300 B2B AI and SaaS robots.txt files measuring blocking and explicit policy coverage for OAI-SearchBot, Claude-SearchBot, PerplexityBot, GPTBot, ClaudeBot, and Google-Extended.",
+  "version": "1.0.0",
+  "homepage": "https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "https://opensource.org/licenses/MIT",
+      "title": "MIT License"
+    }
+  ],
+  "resources": [
+    {
+      "name": "study13_300_robots_ai_searchbots_sanitized",
+      "path": "data/study13_300_robots_ai_searchbots_sanitized.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ]
+}

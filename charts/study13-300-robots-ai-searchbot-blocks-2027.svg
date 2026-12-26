@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+  <rect width="960" height="520" rx="14" fill="#0B1220"/>
+  <text x="40" y="48" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">2027 Q1 Audit of 300 B2B AI SaaS robots.txt Files: AI SearchBot Blocking</text>
+  <text x="40" y="74" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5">0.7% (2/300) block live AI Search citation bots; 3.3% (10/300) block training crawlers</text>
+  
+  <text x="40" y="126" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">No Explicit AI SearchBot Policy in robots.txt</text>
+  <rect x="425" y="111" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="111" width="279" height="20" rx="4" fill="#38BDF8"/>
+  <text x="712" y="126" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">73.3% (220/300)</text>
+  <text x="40" y="176" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks >=1 AI Training Bot (GPTBot / Claude / Google)</text>
+  <rect x="425" y="161" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="161" width="13" height="20" rx="4" fill="#F59E0B"/>
+  <text x="446" y="176" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">3.3% (10/300)</text>
+  <text x="40" y="226" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks GPTBot (OpenAI Training Crawler)</text>
+  <rect x="425" y="211" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="211" width="11" height="20" rx="4" fill="#FB7185"/>
+  <text x="444" y="226" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">3% (9/300)</text>
+  <text x="40" y="276" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks ClaudeBot (Anthropic Crawler)</text>
+  <rect x="425" y="261" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="261" width="9" height="20" rx="4" fill="#A855F7"/>
+  <text x="442" y="276" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">2.3% (7/300)</text>
+  <text x="40" y="326" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks >=1 AI Search Citation Bot (OAI/Claude/Pplx)</text>
+  <rect x="425" y="311" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="311" width="6" height="20" rx="4" fill="#F43F5E"/>
+  <text x="439" y="326" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">0.7% (2/300)</text>
+  <text x="40" y="376" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks OAI-SearchBot (ChatGPT Search Traffic)</text>
+  <rect x="425" y="361" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="361" width="6" height="20" rx="4" fill="#EC4899"/>
+  <text x="439" y="376" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">0.7% (2/300)</text>
+  <text x="40" y="426" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">Blocks PerplexityBot (Perplexity Citations)</text>
+  <rect x="425" y="411" width="380" height="20" rx="4" fill="#1E293B"/>
+  <rect x="425" y="411" width="6" height="20" rx="4" fill="#10B981"/>
+  <text x="439" y="426" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">0.7% (2/300)</text>
+  <line x1="40" y1="472" x2="920" y2="472" stroke="#1E293B" stroke-width="1"/>
+  <text x="40" y="496" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Source: useaitools.me Study #13 (300 Live HTTP-200 B2B AI/SaaS robots.txt Audits, Dec 26, 2026) | useaitools.me/tools/llms-txt-generator/</text>
+</svg>

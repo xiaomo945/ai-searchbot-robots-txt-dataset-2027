@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset in journalism, research, or GEO tooling, please cite it as below."
+type: dataset
+title: "2027 Q1 B2B AI & SaaS robots.txt AI SearchBot Blocking Dataset (n = 300)"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/"
+repository-code: "https://github.com/xiaomo945/ai-searchbot-robots-txt-dataset-2027"
+authors:
+  - name: "UseAITools.me Research"
+keywords:
+  - robots.txt
+  - rfc-9309
+  - oai-searchbot
+  - claude-searchbot
+  - perplexitybot
+  - geo
+  - ai-search

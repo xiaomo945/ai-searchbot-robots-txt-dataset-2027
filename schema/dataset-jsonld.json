@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Q1 B2B AI SaaS robots.txt AI SearchBot Blocking Audit (n = 300)",
+  "description": "Live RFC 9309 HTTP audit of 300 B2B AI and SaaS robots.txt files measuring blocking rates for OAI-SearchBot, Claude-SearchBot, PerplexityBot, GPTBot, ClaudeBot, and Google-Extended.",
+  "url": "https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "creator": {
+    "@type": "Organization",
+    "name": "UseAITools.me",
+    "url": "https://useaitools.me/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://useaitools.me/assets/study13_300_robots_ai_searchbots_sanitized.csv"
+    }
+  ]
+}
