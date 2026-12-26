@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Searchbot robots.txt Simulator &amp; 300-SaaS 2027 Dataset</title>
+<meta name="description" content="Interactive robots.txt AI crawler directive simulator (OAI-SearchBot, PerplexityBot, Claude-SearchBot, GPTBot) paired with the MIT 300-SaaS 2027 audit dataset.">
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:32px auto;padding:0 18px;color:#0f172a;line-height:1.6}
+.card{border:1px solid #cbd5e1;border-radius:10px;padding:18px;margin:16px 0;background:#f8fafc}
+textarea{width:100%;height:140px;font-family:ui-monospace,monospace;font-size:13px;padding:10px;border:1px solid #94a3b8;border-radius:6px;box-sizing:border-box}
+button{background:#0f172a;color:#fff;border:0;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600;margin-top:8px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+th,td{border:1px solid #cbd5e1;padding:8px;text-align:left}
+th{background:#e2e8f0}
+.allow{color:#15803d;font-weight:700}.block{color:#b91c1c;font-weight:700}
+a{color:#1d4ed8}
+</style>
+</head>
+<body>
+<main>
+<h1>AI Searchbot <code>robots.txt</code> Simulator (2027 Dataset · n=300 SaaS)</h1>
+<p>Open-source MIT companion micro-tool for the <strong>2027 AI Searchbot robots.txt Blocking Audit (n=300 B2B SaaS domains)</strong>. Paste any <code>robots.txt</code> below to test whether training bots (<code>GPTBot</code>, <code>ClaudeBot</code>) are accidentally blocking real-time search bots (<code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>Claude-SearchBot</code>).</p>
+
+<div class="card">
+<h2>Live Client-Side <code>robots.txt</code> AI Bot Directive Evaluator</h2>
+<textarea id="inp">User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /</textarea>
+<button onclick="run()">Evaluate AI Searchbot Access</button>
+<div id="out"></div>
+</div>
+
+<div class="card">
+<h2>Pure Track A Technical Resources &amp; Live GEO Tools</h2>
+<ul>
+<li><a href="https://useaitools.me/audit/">Run Live /llms.txt &amp; AI Search GEO Audit on UseAITools.me</a></li>
+<li><a href="https://useaitools.me/badges/">Verify &amp; Embed Free AI-Ready GEO Compliance Badge</a></li>
+<li><a href="https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/">2027 Q1 AI Startup GEO Readiness Benchmark (n=200 SaaS)</a></li>
+<li><a href="https://useaitools.me/blog/ai-agent-docs-llms-txt-markdown-benchmark-2027/">AI Agent Docs /llms.txt &amp; Accept: text/markdown Benchmark (n=100)</a></li>
+<li><a href="https://github.com/xiaomo945/ai-searchbot-robots-txt-dataset-2027">Download Full MIT CSV &amp; Schema on GitHub</a></li>
+</ul>
+</div>
+</main>
+<script>
+const BOTS = ['OAI-SearchBot','ChatGPT-User','PerplexityBot','Claude-SearchBot','GPTBot','ClaudeBot','Google-Extended'];
+function parseRobots(txt){
+  const groups=[];let cur=null;
+  for(const raw of txt.split(/\r?\n/)){
+    const line=raw.replace(/#.*/,'').trim();
+    if(!line) continue;
+    const idx=line.indexOf(':'); if(idx<0) continue;
+    const k=line.slice(0,idx).trim().toLowerCase(), v=line.slice(idx+1).trim();
+    if(k==='user-agent'){cur={ua:v.toLowerCase(),rules:[]};groups.push(cur);}
+    else if(cur && (k==='allow'||k==='disallow')) cur.rules.push({k,v});
+  }
+  return groups;
+}
+function checkBot(groups, bot){
+  const b=bot.toLowerCase();
+  const specific=groups.filter(g=>g.ua===b);
+  const matching=specific.length?specific:groups.filter(g=>g.ua==='*');
+  if(!matching.length) return {status:'ALLOW (default)',cls:'allow'};
+  for(const g of matching){
+    for(const r of g.rules){
+      if(r.k==='disallow' && r.v==='/') return {status:'BLOCKED (Disallow: /)',cls:'block'};
+      if(r.k==='allow' && r.v==='/') return {status:'ALLOWED (Allow: /)',cls:'allow'};
+    }
+  }
+  return {status:'ALLOW (partial/default)',cls:'allow'};
+}
+function run(){
+  const groups=parseRobots(document.getElementById('inp').value);
+  let html='<table><tr><th>Crawler</th><th>Category</th><th>Root (/) Evaluation</th></tr>';
+  for(const bot of BOTS){
+    const res=checkBot(groups,bot);
+    const cat=/SearchBot|User|Perplexity/i.test(bot)?'Real-Time AI Search / Citation':'Model Training';
+    html+='<tr><td><code>'+bot+'</code></td><td>'+cat+'</td><td class="'+res.cls+'">'+res.status+'</td></tr>';
+  }
+  html+='</table>';
+  document.getElementById('out').innerHTML=html;
+}
+run();
+</script>
+</body>
+</html>
