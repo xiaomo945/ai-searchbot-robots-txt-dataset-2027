@@ -1,0 +1,34 @@
+{
+  "cohorts": {
+    "B2B SaaS": {
+      "domains": 148,
+      "names_search_bot": 31,
+      "search_blocks": 1,
+      "training_blocks": 4
+    },
+    "Enterprise SaaS": {
+      "domains": 65,
+      "names_search_bot": 16,
+      "search_blocks": 0,
+      "training_blocks": 0
+    },
+    "YC AI Startup": {
+      "domains": 87,
+      "names_search_bot": 33,
+      "search_blocks": 1,
+      "training_blocks": 6
+    }
+  },
+  "totals": {
+    "domains": 300,
+    "names_search_bot": 80,
+    "no_named_search_bot": 220,
+    "not_named_ClaudeSearchBot": 257,
+    "not_named_OaiSearchBot": 234,
+    "not_named_PerplexityBot": 224,
+    "recorded_smart_split": 7,
+    "search_blocks": 2,
+    "training_block_without_search_block": 8,
+    "training_blocks": 10
+  }
+}
