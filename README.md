@@ -1,5 +1,8 @@
 # 2027 Q1 B2B AI & SaaS `robots.txt` AI SearchBot Blocking Dataset (`n = 300`)
 
+> **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
+
+
 **Canonical Research Report**: [UseAITools.me Study #13](https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/)
 **Free Diagnostic Tools**: [`llms.txt` Generator](https://useaitools.me/tools/llms-txt-generator/) | [B2B GEO AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | [AI Startup GEO Leaderboard](https://useaitools.me/leaderboard/)
 **Companion Gist**: [Public Raw Data Gist](https://gist.github.com/xiaomo945/ac76b5ff7cc47f0c222480e2ec0cecdd)
